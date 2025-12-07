@@ -2,8 +2,11 @@ import React from "react";
 
 export default function Header() {
   return (
+
+    // for header..
     <div className="flex w-full justify-between">
       <div className=" flex  w-2/5 text-4xl font-bold">
+      
         <h1>Jodoo</h1>
       </div>
       <div
